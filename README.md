@@ -18,9 +18,9 @@ Includes a simple AI-style priority suggestion based on task input.
 - Database: SQLite
 
 ## How to Run
-1. Clone the repo:
-2. Install dependencies:
-3. Run the app:
+1. Clone the repo: git clone https: //github.com/HudaFatima/smart-task-manager.git
+2. Install dependencies: pip install -r requirements.txt
+3. Run the app: python app.py
 4. Open your browser at `http://127.0.0.1:5000/`
 
 ## Notes
